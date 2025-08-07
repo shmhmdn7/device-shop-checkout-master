@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <title>Device Shop Checkout | devChallenges.io</title>
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/main.css">
+    <!-- Framework File -->
+    <link rel="stylesheet" href="css/framework.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+  </head>
+  <body>
+    <img src="resources/background-image@2x.png" alt="" class="img">
+    <div class="title d-flex align-center">
+        <h1 class="c-white mr-20">Checkout</h1>
+        <span class="c-white fs-13">3 items</span>
+    </div>
+    <div class="checkout-page d-flex">
+      <div class="summary-section">
+        <div class="product d-flex mb-25">
+          <div class="img center-flex mr-20">
+            <img src="resources/Gold.png" alt="">
+          </div>        
+          <div class="info d-flex space-between">
+            <div>
+              <h4 class="m-0 mb-10">iPhone 12 Pro</h4>
+              <p class="m-0">Golden</p>
+            </div>
+            <div>x 1</div>
+          </div>
+          <div class="right-side d-flex space-between">
+            <h4 class="f-bold">$999.00</h4>
+            <i class="fa-solid fa-x"></i>
+          </div>
+        </div>
+        <div class="product d-flex mb-20">
+          <div class="img center-flex mr-20 watch">
+            <img src="resources/Apple-watchx2.png" alt="">
+          </div>        
+          <div class="info d-flex space-between">
+            <div>
+              <h4 class="m-0 mb-10">Apple Watch</h4>
+              <p class="m-0">Blue</p>
+            </div>
+            <div>x 1</div>
+          </div>
+          <div class="right-side d-flex space-between">
+            <h4 class="f-bold">$399.00</h4>
+            <i class="fa-solid fa-x"></i>
+          </div>
+        </div>
+        <div class="product d-flex mb-20">
+          <div class="img center-flex mr-20 imac">
+            <img src="resources/iMac@2x.png" alt="">
+          </div>        
+          <div class="info d-flex space-between">
+            <div>
+              <h4 class="m-0 mb-10">iMac</h4>
+              <p class="m-0">Green</p>
+            </div>
+            <div>x 1</div>
+          </div>
+          <div class="right-side d-flex space-between">
+            <h4 class="f-bold">$1199.00</h4>
+            <i class="fa-solid fa-x"></i>
+          </div>
+        </div>
+        <form action="" class="pt-20 mb-20">
+          <input type="text" class="bg-white rad-10" placeholder="Enter coupon code">
+          <input type="submit" value="Apply Coupon" class="bg-black c-white">
+        </form>
+        <ul class="m-0">
+          <li class="m-0 d-flex space-between mb-10">
+            <span>Sub total</span>
+            <span>$2597.00</span>
+          </li>
+          <li class="m-0 d-flex space-between mb-10">
+            <span>Tax</span>
+            <span>$623.28</span>
+          </li>
+          <li class="m-0 d-flex space-between">
+            <span>Total</span>
+            <span>$3220.28</span>
+          </li>
+        </ul>
+      </div>
+      <div class="contact-info bg-white">
+        <h4 class="mb-25">Contact Information</h4>
+        <form action="">
+          <label class="d-block fs-14 f-bold mb-10" for="one">First & Last name</label>
+          <input type="text" name="one" id="one" placeholder="Enter first & last name" class="mb-25 w-full">
+          <label class="d-block fs-14 f-bold mb-10" for="two">Email Address</label>
+          <input type="email" name="two" id="two" placeholder="Enter email address" class="mb-25 w-full">
+          <div class="select d-flex w-full">
+            <div>
+              <label for="cnt" class="d-block fs-14 f-bold mb-10">Country</label>
+              <select name="country" id="cnt" class="w-full">
+                <option value="Finland">Finland</option>
+              </select>
+            </div>
+            <div>
+              <label class="d-block fs-14 f-bold mb-10" for="two">Postal Code</label>
+              <input type="text" placeholder="00270" class="w-full">
+            </div>
+          </div>
+          <input type="submit" value="Continue">
+        </form>
+      </div>
+    </div>
+
+    <!--    
+    
+    
+    
+    Finland
+    
+    
+    
+    00270
+    
+    Continue
+     -->
+  </body>
+</html>
